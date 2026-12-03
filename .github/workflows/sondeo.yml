@@ -10,13 +10,15 @@ jobs:
       - run: |
           mkdir -p out && cd out
           python3 - <<'PY'
-          import urllib.request
+          import urllib.request, json
           UA={"User-Agent":"Mozilla/5.0 (X11; Linux x86_64) Chrome/124"}
-          for n,u in [("dai_2026.zip","https://datosabiertos.bogota.gov.co/dataset/7b270013-42ca-436b-9c1e-3bcb7d280c6b/resource/aba0e25d-d407-45f4-9a98-327493b538bd/download/dai_geojson.zip"),
-                      ("dai_2025.zip","https://datosabiertos.bogota.gov.co/dataset/7b270013-42ca-436b-9c1e-3bcb7d280c6b/resource/fc846aa6-68a9-456a-bdd3-f0284e162bd4/download/dai_geojson.zip"),
-                      ("localidades.json","https://datosabiertos.bogota.gov.co/dataset/856cb657-8ca3-4ee8-857f-37211173b1f8/resource/497b8756-0927-4aee-8da9-ca4e32ca3a8a/download/loca.json")]:
-              try: b=urllib.request.urlopen(urllib.request.Request(u,headers=UA),timeout=300).read(); open(n,"wb").write(b); print("OK",n,len(b))
-              except Exception as e: print("ERR",n,e)
+          def raw(u): return urllib.request.urlopen(urllib.request.Request(u,headers=UA),timeout=300).read()
+          m=json.loads(raw("https://datosabiertos.bogota.gov.co/api/3/action/package_show?id=piramide-poblacional-bogota-d-c"))["result"]
+          open("pir_meta.json","w").write(json.dumps(m,ensure_ascii=False,indent=1))
+          for i,r in enumerate(m["resources"]):
+              if "/download/" in r["url"]:
+                  try: b=raw(r["url"]); open(f"pir_{i}_"+r["url"].split("/")[-1],"wb").write(b); print("OK",r["url"],len(b))
+                  except Exception as e: print("ERR",r["url"],e)
           PY
       - run: |
           cd out && git init -q && git checkout -q -b sondeo && git add . && git -c user.name=bot -c user.email=bot@x commit -qm s && git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" sondeo
