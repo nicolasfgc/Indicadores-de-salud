@@ -9,25 +9,8 @@ jobs:
     steps:
       - run: |
           mkdir -p out && cd out
-          python3 - <<'PY'
-          import json, urllib.request, time
-          UA={"User-Agent":"Mozilla/5.0 (X11; Linux x86_64) Chrome/124"}
-          def get(u):
-              return json.loads(urllib.request.urlopen(urllib.request.Request(u,headers=UA),timeout=120).read())
-          B="https://datosabiertos.bogota.gov.co/api/3/action/"
-          todo=[]; s=0
-          while True:
-              try: d=get(B+f"package_search?rows=500&start={s}")["result"]
-              except Exception as e: print("ERR",s,e); break
-              todo+=d["results"]; print(s,len(d["results"]),d["count"])
-              s+=500
-              if s>=d["count"]: break
-              time.sleep(1)
-          json.dump(todo,open("ckan.json","w"),ensure_ascii=False)
-          for a in ["organization_list?all_fields=true","group_list?all_fields=true"]:
-              try: json.dump(get(B+a),open(a.split("?")[0]+".json","w"),ensure_ascii=False)
-              except Exception as e: print("ERR",a,e)
-          PY
-          for u in https://oab.ambientebogota.gov.co/indicadores/ https://saludata.saludcapital.gov.co/osb/indicadores/ https://observatorio.desarrolloeconomico.gov.co/ https://scj.gov.co/es/oficina-oaiee/estadisticas-mapas https://www.simur.gov.co/ https://www.sdp.gov.co/gestion-estudios-estrategicos/estudios-macro/encuesta-multiproposito https://omeg.sdmujer.gov.co/ https://www.educacionbogota.edu.co/portal_institucional/estadisticas-educativas https://www.habitatbogota.gov.co/ https://observatorio.dadep.gov.co/; do n=$(echo $u | md5sum | cut -c1-6); curl -sL -m 60 -A "Mozilla/5.0 Chrome/124" "$u" -o p_$n.html -w "$u %{http_code} %{size_download}\n" >> estado.txt || echo "$u FAIL" >> estado.txt; done
+          curl -sL -m 120 -A "Mozilla/5.0 Chrome/124" "https://oab.ambientebogota.gov.co/arrow/public/api/public/indicadores/" -o oab.json -w "oab %{http_code} %{size_download}\n" >> estado.txt
+          curl -sL -m 120 -A "Mozilla/5.0 Chrome/124" "https://saludata.saludcapital.gov.co/osb/listado-de-indicadores/" -o saludata.html -w "saludata %{http_code} %{size_download}\n" >> estado.txt
+          for u in https://www.shd.gov.co/shd/ https://www.catastrobogota.gov.co/ https://www.movilidadbogota.gov.co/web/ https://www.transmilenio.gov.co/ https://www.idt.gov.co/ https://www.culturarecreacionydeporte.gov.co/ https://www.educacionbogota.edu.co/ https://bogotacomovamos.org/ https://observatorio.desarrolloeconomico.gov.co/ https://scj.gov.co/; do curl -sL -m 40 -o /dev/null -A "Mozilla/5.0 Chrome/124" -w "$u %{http_code}\n" "$u" >> estado.txt || echo "$u FAIL" >> estado.txt; done
       - run: |
           cd out && git init -q && git checkout -q -b sondeo && git add . && git -c user.name=bot -c user.email=bot@x commit -qm s && git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" sondeo
