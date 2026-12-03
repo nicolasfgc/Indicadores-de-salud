@@ -10,33 +10,13 @@ jobs:
       - run: |
           mkdir -p out && cd out
           python3 - <<'PY'
-          import json, urllib.request, urllib.parse, time, os, re
+          import urllib.request
           UA={"User-Agent":"Mozilla/5.0 (X11; Linux x86_64) Chrome/124"}
-          def raw(u, t=180): return urllib.request.urlopen(urllib.request.Request(u,headers=UA),timeout=t).read()
-          B="https://datosabiertos.bogota.gov.co/api/3/action/package_show?id="
-          P=["pib-bogota","pobreza-y-desigualdad-en-bogota-d-c","porcentaje-de-ocupacion-de-los-servicios-de-hospitalizacion-general-ucim-y-uci-en-bogota-d-c",
-             "tasa-de-mortalidad-infantil-en-bogota-d-c","tasa-de-mortalidad-en-menores-de-5-anos-en-bogota-d-c","tasa-de-mortalidad-por-desnutricion-en-ninos-menores-de-5-anos-en-bogota-d-c",
-             "tasa-de-mortalidad-por-enfermedad-diarreica-aguda-en-menores-de-5-anos-en-bogota-d-c","desabastecimiento-de-medicamentos","tasa-de-suicidio-en-bogota-d-c",
-             "tasa-de-fecundidad-en-mujeres-de-15-a-19-anos-de-edad-en-bogota-d-c","condiciones-de-habitabilidad-y-accesibilidad-bateria-de-indicadores",
-             "vivienda-y-mercado-inmobiliario-bateria-de-indicadores","informe-acumulado-de-la-deuda-publica-administracion-central-sdh-marzo-2024-bogota-d-c",
-             "informe-de-rentas-e-ingresos-bogota","informe-de-gastos-e-inversiones-bogota","delito-de-alto-impacto-bogota-d-c"]
-          for p in P:
-              os.makedirs(p, exist_ok=True)
-              try:
-                  d=json.loads(raw(B+p))["result"]; json.dump(d,open(f"{p}/meta.json","w"),ensure_ascii=False,indent=1)
-              except Exception as e: print("ERR meta",p,e); continue
-              rs=[r for r in d["resources"] if (r.get("format") or "").upper() in ("CSV","XLSX","XLS","ODS") and "/download/" in (r.get("url") or "")]
-              rs.sort(key=lambda r: r.get("created") or "", reverse=True)
-              for i,r in enumerate(rs[:3]):
-                  try:
-                      b=raw(r["url"]); n=f"{p}/{i}_"+re.sub(r"[^\w.-]","_",r["url"].split("/")[-1])[-80:]
-                      open(n,"wb").write(b); print("OK",n,len(b))
-                  except Exception as e: print("ERR",p,r["url"],e)
-              time.sleep(1)
-          A="https://oaiee.scj.gov.co/agc/rest/services/Tematicos_Pub/CifrasSCJ/MapServer"
-          for nom,u in [("capas",A+"?f=json"),("capa0",A+"/0?f=json"),("cuenta",A+"/0/query?where=1%3D1&returnCountOnly=true&f=json"),("muestra",A+"/0/query?where=1%3D1&outFields=*&returnGeometry=false&resultRecordCount=5&f=json")]:
-              try: open(f"scj_{nom}.json","wb").write(raw(u,60)); print("OK scj",nom)
-              except Exception as e: print("ERR scj",nom,e)
+          for n,u in [("dai_2026.zip","https://datosabiertos.bogota.gov.co/dataset/7b270013-42ca-436b-9c1e-3bcb7d280c6b/resource/aba0e25d-d407-45f4-9a98-327493b538bd/download/dai_geojson.zip"),
+                      ("dai_2025.zip","https://datosabiertos.bogota.gov.co/dataset/7b270013-42ca-436b-9c1e-3bcb7d280c6b/resource/fc846aa6-68a9-456a-bdd3-f0284e162bd4/download/dai_geojson.zip"),
+                      ("localidades.json","https://datosabiertos.bogota.gov.co/dataset/856cb657-8ca3-4ee8-857f-37211173b1f8/resource/497b8756-0927-4aee-8da9-ca4e32ca3a8a/download/loca.json")]:
+              try: b=urllib.request.urlopen(urllib.request.Request(u,headers=UA),timeout=300).read(); open(n,"wb").write(b); print("OK",n,len(b))
+              except Exception as e: print("ERR",n,e)
           PY
       - run: |
           cd out && git init -q && git checkout -q -b sondeo && git add . && git -c user.name=bot -c user.email=bot@x commit -qm s && git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" sondeo
