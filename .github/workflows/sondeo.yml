@@ -1,0 +1,42 @@
+name: sondeo
+on:
+  push:
+    paths: [".github/workflows/sondeo.yml"]
+permissions: {contents: write}
+jobs:
+  s:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          mkdir -p out && cd out
+          python3 - <<'PY'
+          import json, urllib.request, urllib.parse, time, os, re
+          UA={"User-Agent":"Mozilla/5.0 (X11; Linux x86_64) Chrome/124"}
+          def raw(u, t=180): return urllib.request.urlopen(urllib.request.Request(u,headers=UA),timeout=t).read()
+          B="https://datosabiertos.bogota.gov.co/api/3/action/package_show?id="
+          P=["pib-bogota","pobreza-y-desigualdad-en-bogota-d-c","porcentaje-de-ocupacion-de-los-servicios-de-hospitalizacion-general-ucim-y-uci-en-bogota-d-c",
+             "tasa-de-mortalidad-infantil-en-bogota-d-c","tasa-de-mortalidad-en-menores-de-5-anos-en-bogota-d-c","tasa-de-mortalidad-por-desnutricion-en-ninos-menores-de-5-anos-en-bogota-d-c",
+             "tasa-de-mortalidad-por-enfermedad-diarreica-aguda-en-menores-de-5-anos-en-bogota-d-c","desabastecimiento-de-medicamentos","tasa-de-suicidio-en-bogota-d-c",
+             "tasa-de-fecundidad-en-mujeres-de-15-a-19-anos-de-edad-en-bogota-d-c","condiciones-de-habitabilidad-y-accesibilidad-bateria-de-indicadores",
+             "vivienda-y-mercado-inmobiliario-bateria-de-indicadores","informe-acumulado-de-la-deuda-publica-administracion-central-sdh-marzo-2024-bogota-d-c",
+             "informe-de-rentas-e-ingresos-bogota","informe-de-gastos-e-inversiones-bogota","delito-de-alto-impacto-bogota-d-c"]
+          for p in P:
+              os.makedirs(p, exist_ok=True)
+              try:
+                  d=json.loads(raw(B+p))["result"]; json.dump(d,open(f"{p}/meta.json","w"),ensure_ascii=False,indent=1)
+              except Exception as e: print("ERR meta",p,e); continue
+              rs=[r for r in d["resources"] if (r.get("format") or "").upper() in ("CSV","XLSX","XLS","ODS") and "/download/" in (r.get("url") or "")]
+              rs.sort(key=lambda r: r.get("created") or "", reverse=True)
+              for i,r in enumerate(rs[:3]):
+                  try:
+                      b=raw(r["url"]); n=f"{p}/{i}_"+re.sub(r"[^\w.-]","_",r["url"].split("/")[-1])[-80:]
+                      open(n,"wb").write(b); print("OK",n,len(b))
+                  except Exception as e: print("ERR",p,r["url"],e)
+              time.sleep(1)
+          A="https://oaiee.scj.gov.co/agc/rest/services/Tematicos_Pub/CifrasSCJ/MapServer"
+          for nom,u in [("capas",A+"?f=json"),("capa0",A+"/0?f=json"),("cuenta",A+"/0/query?where=1%3D1&returnCountOnly=true&f=json"),("muestra",A+"/0/query?where=1%3D1&outFields=*&returnGeometry=false&resultRecordCount=5&f=json")]:
+              try: open(f"scj_{nom}.json","wb").write(raw(u,60)); print("OK scj",nom)
+              except Exception as e: print("ERR scj",nom,e)
+          PY
+      - run: |
+          cd out && git init -q && git checkout -q -b sondeo && git add . && git -c user.name=bot -c user.email=bot@x commit -qm s && git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" sondeo
