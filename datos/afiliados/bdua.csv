@@ -1082,3 +1082,551 @@ fecha,cod_depto,regimen,eps,afiliados
 2026-12-01,99,contributivo,Nueva EPS,10046
 2026-12-01,99,subsidiado,Mallamas,44948
 2026-12-01,99,subsidiado,Nueva EPS,35275
+2027-01-01,05,contributivo,Aliansalud,1
+2027-01-01,05,contributivo,Cajacopi,2
+2027-01-01,05,contributivo,Comfachocó,1
+2027-01-01,05,contributivo,Coosalud,55176
+2027-01-01,05,contributivo,Empresas Publicas De Medellin - Departam,6661
+2027-01-01,05,contributivo,Emssanar,1
+2027-01-01,05,contributivo,Familiar de Colombia,536
+2027-01-01,05,contributivo,Fondo Pasivo Social De Los Ferrocarriles,1876
+2027-01-01,05,contributivo,Mutual Ser,3
+2027-01-01,05,contributivo,Nueva EPS,590229
+2027-01-01,05,contributivo,SOS,1
+2027-01-01,05,contributivo,Salud Total,427201
+2027-01-01,05,contributivo,Sanitas,136059
+2027-01-01,05,contributivo,Savia Salud,150643
+2027-01-01,05,contributivo,Sura,2741044
+2027-01-01,05,subsidiado,Cajacopi,5
+2027-01-01,05,subsidiado,Coosalud,407443
+2027-01-01,05,subsidiado,Familiar de Colombia,22420
+2027-01-01,05,subsidiado,Mutual Ser,3
+2027-01-01,05,subsidiado,Nueva EPS,334161
+2027-01-01,05,subsidiado,SOS,1
+2027-01-01,05,subsidiado,Salud Total,134898
+2027-01-01,05,subsidiado,Sanitas,19586
+2027-01-01,05,subsidiado,Savia Salud,1518224
+2027-01-01,05,subsidiado,Sura,479415
+2027-01-01,08,contributivo,Aliansalud,2
+2027-01-01,08,contributivo,Cajacopi,12340
+2027-01-01,08,contributivo,Coosalud,23559
+2027-01-01,08,contributivo,Dusakawi,1
+2027-01-01,08,contributivo,Familiar de Colombia,796
+2027-01-01,08,contributivo,Famisanar,11588
+2027-01-01,08,contributivo,Fondo Pasivo Social De Los Ferrocarriles,3823
+2027-01-01,08,contributivo,Mutual Ser,74353
+2027-01-01,08,contributivo,Nueva EPS,152687
+2027-01-01,08,contributivo,Salud Total,319565
+2027-01-01,08,contributivo,Sanitas,191981
+2027-01-01,08,contributivo,Sura,398698
+2027-01-01,08,subsidiado,Cajacopi,258248
+2027-01-01,08,subsidiado,Capital Salud,1
+2027-01-01,08,subsidiado,Coosalud,313161
+2027-01-01,08,subsidiado,Familiar de Colombia,26699
+2027-01-01,08,subsidiado,Famisanar,17350
+2027-01-01,08,subsidiado,Mutual Ser,499802
+2027-01-01,08,subsidiado,Nueva EPS,237223
+2027-01-01,08,subsidiado,Salud Total,123563
+2027-01-01,08,subsidiado,Sanitas,32021
+2027-01-01,08,subsidiado,Sura,106675
+2027-01-01,11,contributivo,Aliansalud,243838
+2027-01-01,11,contributivo,Asmet Salud,2
+2027-01-01,11,contributivo,Cajacopi,5
+2027-01-01,11,contributivo,Capital Salud,61861
+2027-01-01,11,contributivo,Compensar,1278436
+2027-01-01,11,contributivo,Coosalud,7149
+2027-01-01,11,contributivo,Familiar de Colombia,1
+2027-01-01,11,contributivo,Famisanar,891107
+2027-01-01,11,contributivo,Fondo Pasivo Social De Los Ferrocarriles,2647
+2027-01-01,11,contributivo,Mallamas,34
+2027-01-01,11,contributivo,Mutual Ser,7
+2027-01-01,11,contributivo,Nueva EPS,422078
+2027-01-01,11,contributivo,SOS,4
+2027-01-01,11,contributivo,Salud Total,900966
+2027-01-01,11,contributivo,Sanitas,1653224
+2027-01-01,11,contributivo,Sura,444226
+2027-01-01,11,subsidiado,Asmet Salud,1
+2027-01-01,11,subsidiado,Cajacopi,9
+2027-01-01,11,subsidiado,Capital Salud,843134
+2027-01-01,11,subsidiado,Compensar,197399
+2027-01-01,11,subsidiado,Coosalud,27299
+2027-01-01,11,subsidiado,Famisanar,223212
+2027-01-01,11,subsidiado,Mallamas,81
+2027-01-01,11,subsidiado,Mutual Ser,3
+2027-01-01,11,subsidiado,Nueva EPS,117984
+2027-01-01,11,subsidiado,Salud Total,211806
+2027-01-01,11,subsidiado,Sanitas,153401
+2027-01-01,11,subsidiado,Sura,67534
+2027-01-01,13,contributivo,Aliansalud,2
+2027-01-01,13,contributivo,Cajacopi,7846
+2027-01-01,13,contributivo,Coosalud,27503
+2027-01-01,13,contributivo,Familiar de Colombia,3056
+2027-01-01,13,contributivo,Famisanar,7781
+2027-01-01,13,contributivo,Fondo Pasivo Social De Los Ferrocarriles,3341
+2027-01-01,13,contributivo,Mutual Ser,152902
+2027-01-01,13,contributivo,Nueva EPS,79743
+2027-01-01,13,contributivo,Salud Total,243727
+2027-01-01,13,contributivo,Sanitas,85949
+2027-01-01,13,contributivo,Sura,87253
+2027-01-01,13,subsidiado,Cajacopi,159854
+2027-01-01,13,subsidiado,Coosalud,323789
+2027-01-01,13,subsidiado,Familiar de Colombia,29786
+2027-01-01,13,subsidiado,Famisanar,10404
+2027-01-01,13,subsidiado,Mutual Ser,768064
+2027-01-01,13,subsidiado,Nueva EPS,220894
+2027-01-01,13,subsidiado,Salud Total,93399
+2027-01-01,13,subsidiado,Sanitas,15550
+2027-01-01,13,subsidiado,Savia Salud,2
+2027-01-01,13,subsidiado,Sura,25175
+2027-01-01,15,contributivo,Asmet Salud,1
+2027-01-01,15,contributivo,Cajacopi,4233
+2027-01-01,15,contributivo,Capresoca,3
+2027-01-01,15,contributivo,Coosalud,17101
+2027-01-01,15,contributivo,Famisanar,67663
+2027-01-01,15,contributivo,Fondo Pasivo Social De Los Ferrocarriles,218
+2027-01-01,15,contributivo,Nueva EPS,209320
+2027-01-01,15,contributivo,Salud Total,23395
+2027-01-01,15,contributivo,Sanitas,151100
+2027-01-01,15,contributivo,Sura,6318
+2027-01-01,15,subsidiado,Cajacopi,71347
+2027-01-01,15,subsidiado,Capresoca,2
+2027-01-01,15,subsidiado,Coosalud,92890
+2027-01-01,15,subsidiado,Familiar de Colombia,1
+2027-01-01,15,subsidiado,Famisanar,48810
+2027-01-01,15,subsidiado,Nueva EPS,414383
+2027-01-01,15,subsidiado,Salud Total,7312
+2027-01-01,15,subsidiado,Sanitas,52849
+2027-01-01,15,subsidiado,Sura,1610
+2027-01-01,17,contributivo,Coosalud,316
+2027-01-01,17,contributivo,Empresas Publicas De Medellin - Departam,2
+2027-01-01,17,contributivo,Famisanar,5970
+2027-01-01,17,contributivo,Fondo Pasivo Social De Los Ferrocarriles,446
+2027-01-01,17,contributivo,Mallamas,768
+2027-01-01,17,contributivo,Nueva EPS,142849
+2027-01-01,17,contributivo,SOS,2
+2027-01-01,17,contributivo,Salud Total,132581
+2027-01-01,17,contributivo,Sanitas,47961
+2027-01-01,17,contributivo,Sura,143527
+2027-01-01,17,subsidiado,Coosalud,6608
+2027-01-01,17,subsidiado,Famisanar,13512
+2027-01-01,17,subsidiado,Mallamas,5982
+2027-01-01,17,subsidiado,Nueva EPS,226546
+2027-01-01,17,subsidiado,SOS,1
+2027-01-01,17,subsidiado,Salud Total,124700
+2027-01-01,17,subsidiado,Sanitas,13652
+2027-01-01,17,subsidiado,Sura,43825
+2027-01-01,18,contributivo,Asmet Salud,12098
+2027-01-01,18,contributivo,Coosalud,1
+2027-01-01,18,contributivo,Familiar de Colombia,2
+2027-01-01,18,contributivo,Nueva EPS,32360
+2027-01-01,18,contributivo,Salud Total,275
+2027-01-01,18,contributivo,Sanitas,28399
+2027-01-01,18,subsidiado,Asmet Salud,284834
+2027-01-01,18,subsidiado,Cajacopi,1
+2027-01-01,18,subsidiado,Familiar de Colombia,2
+2027-01-01,18,subsidiado,Nueva EPS,38911
+2027-01-01,18,subsidiado,Salud Total,207
+2027-01-01,18,subsidiado,Sanitas,12767
+2027-01-01,19,contributivo,AIC,18242
+2027-01-01,19,contributivo,Asmet Salud,18534
+2027-01-01,19,contributivo,Coosalud,756
+2027-01-01,19,contributivo,Emssanar,4492
+2027-01-01,19,contributivo,Familiar de Colombia,277
+2027-01-01,19,contributivo,Fondo Pasivo Social De Los Ferrocarriles,63
+2027-01-01,19,contributivo,Mallamas,2705
+2027-01-01,19,contributivo,Nueva EPS,109793
+2027-01-01,19,contributivo,SOS,42567
+2027-01-01,19,contributivo,Salud Total,388
+2027-01-01,19,contributivo,Sanitas,91162
+2027-01-01,19,contributivo,Sura,2849
+2027-01-01,19,subsidiado,AIC,241656
+2027-01-01,19,subsidiado,Asmet Salud,416231
+2027-01-01,19,subsidiado,Capital Salud,1
+2027-01-01,19,subsidiado,Coosalud,5322
+2027-01-01,19,subsidiado,Emssanar,81923
+2027-01-01,19,subsidiado,Familiar de Colombia,8341
+2027-01-01,19,subsidiado,Mallamas,34499
+2027-01-01,19,subsidiado,Nueva EPS,185937
+2027-01-01,19,subsidiado,SOS,19550
+2027-01-01,19,subsidiado,Salud Total,210
+2027-01-01,19,subsidiado,Sanitas,35743
+2027-01-01,19,subsidiado,Sura,2806
+2027-01-01,20,contributivo,Asmet Salud,3579
+2027-01-01,20,contributivo,Cajacopi,7960
+2027-01-01,20,contributivo,Capresoca,2
+2027-01-01,20,contributivo,Coosalud,6240
+2027-01-01,20,contributivo,Dusakawi,3887
+2027-01-01,20,contributivo,Familiar de Colombia,317
+2027-01-01,20,contributivo,Famisanar,14894
+2027-01-01,20,contributivo,Fondo Pasivo Social De Los Ferrocarriles,395
+2027-01-01,20,contributivo,Mutual Ser,1339
+2027-01-01,20,contributivo,Nueva EPS,95998
+2027-01-01,20,contributivo,Salud Mía,1
+2027-01-01,20,contributivo,Salud Total,138912
+2027-01-01,20,contributivo,Sanitas,59462
+2027-01-01,20,contributivo,Sura,4
+2027-01-01,20,subsidiado,Asmet Salud,99879
+2027-01-01,20,subsidiado,Cajacopi,201652
+2027-01-01,20,subsidiado,Capital Salud,1
+2027-01-01,20,subsidiado,Capresoca,1
+2027-01-01,20,subsidiado,Coosalud,114036
+2027-01-01,20,subsidiado,Dusakawi,93833
+2027-01-01,20,subsidiado,Familiar de Colombia,9836
+2027-01-01,20,subsidiado,Famisanar,20053
+2027-01-01,20,subsidiado,Mutual Ser,11684
+2027-01-01,20,subsidiado,Nueva EPS,294495
+2027-01-01,20,subsidiado,Salud Total,78387
+2027-01-01,20,subsidiado,Sanitas,25999
+2027-01-01,23,contributivo,Cajacopi,3402
+2027-01-01,23,contributivo,Coosalud,5009
+2027-01-01,23,contributivo,Empresas Publicas De Medellin - Departam,1
+2027-01-01,23,contributivo,Familiar de Colombia,340
+2027-01-01,23,contributivo,Famisanar,1
+2027-01-01,23,contributivo,Mutual Ser,71343
+2027-01-01,23,contributivo,Nueva EPS,105061
+2027-01-01,23,contributivo,Salud Total,111500
+2027-01-01,23,contributivo,Sanitas,41402
+2027-01-01,23,contributivo,Sura,12174
+2027-01-01,23,subsidiado,Cajacopi,133907
+2027-01-01,23,subsidiado,Comfachocó,1
+2027-01-01,23,subsidiado,Coosalud,103511
+2027-01-01,23,subsidiado,Familiar de Colombia,15371
+2027-01-01,23,subsidiado,Mutual Ser,561131
+2027-01-01,23,subsidiado,Nueva EPS,422650
+2027-01-01,23,subsidiado,Salud Total,58194
+2027-01-01,23,subsidiado,Sanitas,17537
+2027-01-01,23,subsidiado,Sura,3045
+2027-01-01,25,contributivo,Capital Salud,1292
+2027-01-01,25,contributivo,Compensar,210818
+2027-01-01,25,contributivo,Coosalud,4072
+2027-01-01,25,contributivo,Familiar de Colombia,122
+2027-01-01,25,contributivo,Famisanar,495948
+2027-01-01,25,contributivo,Fondo Pasivo Social De Los Ferrocarriles,1809
+2027-01-01,25,contributivo,Mutual Ser,3
+2027-01-01,25,contributivo,Nueva EPS,275258
+2027-01-01,25,contributivo,Pijaos Salud,8
+2027-01-01,25,contributivo,SOS,4
+2027-01-01,25,contributivo,Salud Total,296740
+2027-01-01,25,contributivo,Sanitas,341286
+2027-01-01,25,contributivo,Savia Salud,1
+2027-01-01,25,contributivo,Sura,87816
+2027-01-01,25,subsidiado,Asmet Salud,1
+2027-01-01,25,subsidiado,Cajacopi,11
+2027-01-01,25,subsidiado,Capital Salud,13634
+2027-01-01,25,subsidiado,Comfaoriente,3
+2027-01-01,25,subsidiado,Compensar,79844
+2027-01-01,25,subsidiado,Coosalud,52833
+2027-01-01,25,subsidiado,Familiar de Colombia,1569
+2027-01-01,25,subsidiado,Famisanar,333824
+2027-01-01,25,subsidiado,Nueva EPS,337000
+2027-01-01,25,subsidiado,Salud Total,139306
+2027-01-01,25,subsidiado,Sanitas,93872
+2027-01-01,25,subsidiado,Sura,21892
+2027-01-01,27,contributivo,Comfachocó,4840
+2027-01-01,27,contributivo,Coosalud,1219
+2027-01-01,27,contributivo,Nueva EPS,33390
+2027-01-01,27,contributivo,Salud Total,413
+2027-01-01,27,contributivo,Sanitas,15406
+2027-01-01,27,subsidiado,Comfachocó,163258
+2027-01-01,27,subsidiado,Coosalud,6814
+2027-01-01,27,subsidiado,Nueva EPS,187481
+2027-01-01,27,subsidiado,Salud Total,343
+2027-01-01,27,subsidiado,Sanitas,29926
+2027-01-01,41,contributivo,Asmet Salud,3265
+2027-01-01,41,contributivo,Coosalud,129
+2027-01-01,41,contributivo,Famisanar,5825
+2027-01-01,41,contributivo,Fondo Pasivo Social De Los Ferrocarriles,145
+2027-01-01,41,contributivo,Mallamas,388
+2027-01-01,41,contributivo,Nueva EPS,171385
+2027-01-01,41,contributivo,Salud Total,4523
+2027-01-01,41,contributivo,Sanitas,143518
+2027-01-01,41,contributivo,Sura,5
+2027-01-01,41,subsidiado,Asmet Salud,114225
+2027-01-01,41,subsidiado,Cajacopi,1
+2027-01-01,41,subsidiado,Coosalud,5368
+2027-01-01,41,subsidiado,Familiar de Colombia,1
+2027-01-01,41,subsidiado,Famisanar,20047
+2027-01-01,41,subsidiado,Mallamas,9090
+2027-01-01,41,subsidiado,Nueva EPS,408057
+2027-01-01,41,subsidiado,Pijaos Salud,2
+2027-01-01,41,subsidiado,SOS,1
+2027-01-01,41,subsidiado,Salud Total,29408
+2027-01-01,41,subsidiado,Sanitas,273349
+2027-01-01,44,contributivo,Anas Wayuu,18909
+2027-01-01,44,contributivo,Cajacopi,6166
+2027-01-01,44,contributivo,Coosalud,1
+2027-01-01,44,contributivo,Dusakawi,7223
+2027-01-01,44,contributivo,Familiar de Colombia,5012
+2027-01-01,44,contributivo,Nueva EPS,47700
+2027-01-01,44,contributivo,Salud Total,13518
+2027-01-01,44,contributivo,Sanitas,64583
+2027-01-01,44,subsidiado,Anas Wayuu,288587
+2027-01-01,44,subsidiado,Cajacopi,188844
+2027-01-01,44,subsidiado,Coosalud,4
+2027-01-01,44,subsidiado,Dusakawi,191544
+2027-01-01,44,subsidiado,Familiar de Colombia,143505
+2027-01-01,44,subsidiado,Nueva EPS,113314
+2027-01-01,44,subsidiado,Salud Total,16314
+2027-01-01,44,subsidiado,Sanitas,42932
+2027-01-01,47,contributivo,Cajacopi,4501
+2027-01-01,47,contributivo,Compensar,1
+2027-01-01,47,contributivo,Coosalud,17001
+2027-01-01,47,contributivo,Dusakawi,284
+2027-01-01,47,contributivo,Familiar de Colombia,62
+2027-01-01,47,contributivo,Famisanar,6459
+2027-01-01,47,contributivo,Fondo Pasivo Social De Los Ferrocarriles,3550
+2027-01-01,47,contributivo,Mutual Ser,35517
+2027-01-01,47,contributivo,Nueva EPS,69480
+2027-01-01,47,contributivo,Salud Total,155084
+2027-01-01,47,contributivo,Sanitas,82977
+2027-01-01,47,contributivo,Sura,7864
+2027-01-01,47,subsidiado,Asmet Salud,2
+2027-01-01,47,subsidiado,Cajacopi,128181
+2027-01-01,47,subsidiado,Capital Salud,1
+2027-01-01,47,subsidiado,Coosalud,274373
+2027-01-01,47,subsidiado,Dusakawi,18103
+2027-01-01,47,subsidiado,Familiar de Colombia,2971
+2027-01-01,47,subsidiado,Famisanar,10473
+2027-01-01,47,subsidiado,Mutual Ser,226589
+2027-01-01,47,subsidiado,Nueva EPS,242784
+2027-01-01,47,subsidiado,Salud Total,83272
+2027-01-01,47,subsidiado,Sanitas,19321
+2027-01-01,47,subsidiado,Sura,5146
+2027-01-01,50,contributivo,Aliansalud,1
+2027-01-01,50,contributivo,Cajacopi,9424
+2027-01-01,50,contributivo,Capital Salud,24118
+2027-01-01,50,contributivo,Coosalud,757
+2027-01-01,50,contributivo,Famisanar,37083
+2027-01-01,50,contributivo,Fondo Pasivo Social De Los Ferrocarriles,57
+2027-01-01,50,contributivo,Mallamas,261
+2027-01-01,50,contributivo,Nueva EPS,80963
+2027-01-01,50,contributivo,Pijaos Salud,2025
+2027-01-01,50,contributivo,Salud Total,131434
+2027-01-01,50,contributivo,Sanitas,167016
+2027-01-01,50,contributivo,Sura,2
+2027-01-01,50,subsidiado,Cajacopi,118570
+2027-01-01,50,subsidiado,Capital Salud,221625
+2027-01-01,50,subsidiado,Coosalud,6019
+2027-01-01,50,subsidiado,Famisanar,29470
+2027-01-01,50,subsidiado,Mallamas,1671
+2027-01-01,50,subsidiado,Nueva EPS,141956
+2027-01-01,50,subsidiado,Pijaos Salud,13951
+2027-01-01,50,subsidiado,Salud Total,56151
+2027-01-01,50,subsidiado,Sanitas,37138
+2027-01-01,52,contributivo,Asmet Salud,4449
+2027-01-01,52,contributivo,Coosalud,3
+2027-01-01,52,contributivo,Emssanar,33053
+2027-01-01,52,contributivo,Familiar de Colombia,2
+2027-01-01,52,contributivo,Famisanar,2898
+2027-01-01,52,contributivo,Fondo Pasivo Social De Los Ferrocarriles,141
+2027-01-01,52,contributivo,Mallamas,17792
+2027-01-01,52,contributivo,Nueva EPS,104573
+2027-01-01,52,contributivo,Sanitas,118483
+2027-01-01,52,contributivo,Sura,1
+2027-01-01,52,subsidiado,Asmet Salud,148831
+2027-01-01,52,subsidiado,Coosalud,2
+2027-01-01,52,subsidiado,Emssanar,546795
+2027-01-01,52,subsidiado,Famisanar,5344
+2027-01-01,52,subsidiado,Mallamas,224096
+2027-01-01,52,subsidiado,Nueva EPS,128934
+2027-01-01,52,subsidiado,Sanitas,103625
+2027-01-01,54,contributivo,Comfaoriente,17667
+2027-01-01,54,contributivo,Coosalud,43986
+2027-01-01,54,contributivo,Fondo Pasivo Social De Los Ferrocarriles,39
+2027-01-01,54,contributivo,Nueva EPS,207446
+2027-01-01,54,contributivo,Salud Mía,1
+2027-01-01,54,contributivo,Salud Total,4099
+2027-01-01,54,contributivo,Sanitas,157844
+2027-01-01,54,contributivo,Sura,2
+2027-01-01,54,subsidiado,Cajacopi,2
+2027-01-01,54,subsidiado,Capresoca,4
+2027-01-01,54,subsidiado,Comfaoriente,238683
+2027-01-01,54,subsidiado,Coosalud,330593
+2027-01-01,54,subsidiado,Nueva EPS,594307
+2027-01-01,54,subsidiado,Salud Total,4506
+2027-01-01,54,subsidiado,Sanitas,144052
+2027-01-01,63,contributivo,Aliansalud,1
+2027-01-01,63,contributivo,Asmet Salud,3752
+2027-01-01,63,contributivo,Coosalud,6
+2027-01-01,63,contributivo,Famisanar,2278
+2027-01-01,63,contributivo,Fondo Pasivo Social De Los Ferrocarriles,184
+2027-01-01,63,contributivo,Nueva EPS,70248
+2027-01-01,63,contributivo,SOS,13055
+2027-01-01,63,contributivo,Salud Total,33673
+2027-01-01,63,contributivo,Sanitas,71214
+2027-01-01,63,contributivo,Sura,96660
+2027-01-01,63,subsidiado,Asmet Salud,52080
+2027-01-01,63,subsidiado,Coosalud,9
+2027-01-01,63,subsidiado,Famisanar,3876
+2027-01-01,63,subsidiado,Nueva EPS,142630
+2027-01-01,63,subsidiado,SOS,6203
+2027-01-01,63,subsidiado,Salud Total,16219
+2027-01-01,63,subsidiado,Sanitas,19208
+2027-01-01,63,subsidiado,Sura,38595
+2027-01-01,66,contributivo,Asmet Salud,9003
+2027-01-01,66,contributivo,Comfenalco Valle,1902
+2027-01-01,66,contributivo,Coosalud,2748
+2027-01-01,66,contributivo,Empresas Publicas De Medellin - Departam,1
+2027-01-01,66,contributivo,Famisanar,3546
+2027-01-01,66,contributivo,Fondo Pasivo Social De Los Ferrocarriles,158
+2027-01-01,66,contributivo,Nueva EPS,81331
+2027-01-01,66,contributivo,Pijaos Salud,1844
+2027-01-01,66,contributivo,SOS,37518
+2027-01-01,66,contributivo,Salud Total,239222
+2027-01-01,66,contributivo,Sanitas,62164
+2027-01-01,66,contributivo,Sura,137504
+2027-01-01,66,subsidiado,Asmet Salud,143700
+2027-01-01,66,subsidiado,Cajacopi,2
+2027-01-01,66,subsidiado,Comfenalco Valle,10222
+2027-01-01,66,subsidiado,Coosalud,28941
+2027-01-01,66,subsidiado,Famisanar,8496
+2027-01-01,66,subsidiado,Nueva EPS,98054
+2027-01-01,66,subsidiado,Pijaos Salud,30126
+2027-01-01,66,subsidiado,SOS,21964
+2027-01-01,66,subsidiado,Salud Total,107706
+2027-01-01,66,subsidiado,Sanitas,16196
+2027-01-01,66,subsidiado,Sura,33263
+2027-01-01,68,contributivo,Aliansalud,1
+2027-01-01,68,contributivo,Cajacopi,1
+2027-01-01,68,contributivo,Coosalud,38675
+2027-01-01,68,contributivo,Famisanar,48222
+2027-01-01,68,contributivo,Fondo Pasivo Social De Los Ferrocarriles,1334
+2027-01-01,68,contributivo,Nueva EPS,393586
+2027-01-01,68,contributivo,SOS,1
+2027-01-01,68,contributivo,Salud Mía,65466
+2027-01-01,68,contributivo,Salud Total,179135
+2027-01-01,68,contributivo,Sanitas,243516
+2027-01-01,68,contributivo,Sura,120974
+2027-01-01,68,subsidiado,Cajacopi,3
+2027-01-01,68,subsidiado,Capital Salud,1
+2027-01-01,68,subsidiado,Capresoca,1
+2027-01-01,68,subsidiado,Coosalud,308063
+2027-01-01,68,subsidiado,Familiar de Colombia,1
+2027-01-01,68,subsidiado,Famisanar,52659
+2027-01-01,68,subsidiado,Nueva EPS,509224
+2027-01-01,68,subsidiado,Salud Mía,25030
+2027-01-01,68,subsidiado,Salud Total,106854
+2027-01-01,68,subsidiado,Sanitas,142533
+2027-01-01,68,subsidiado,Sura,40013
+2027-01-01,70,contributivo,Cajacopi,1711
+2027-01-01,70,contributivo,Coosalud,4730
+2027-01-01,70,contributivo,Familiar de Colombia,4734
+2027-01-01,70,contributivo,Mutual Ser,36317
+2027-01-01,70,contributivo,Nueva EPS,28885
+2027-01-01,70,contributivo,Salud Total,74607
+2027-01-01,70,contributivo,Sanitas,14996
+2027-01-01,70,contributivo,Sura,3
+2027-01-01,70,subsidiado,Cajacopi,57382
+2027-01-01,70,subsidiado,Coosalud,129295
+2027-01-01,70,subsidiado,Familiar de Colombia,114216
+2027-01-01,70,subsidiado,Mutual Ser,276539
+2027-01-01,70,subsidiado,Nueva EPS,145999
+2027-01-01,70,subsidiado,Salud Total,44858
+2027-01-01,70,subsidiado,Sanitas,6133
+2027-01-01,73,contributivo,Asmet Salud,2546
+2027-01-01,73,contributivo,Coosalud,64
+2027-01-01,73,contributivo,Famisanar,31064
+2027-01-01,73,contributivo,Fondo Pasivo Social De Los Ferrocarriles,465
+2027-01-01,73,contributivo,Mallamas,11
+2027-01-01,73,contributivo,Nueva EPS,139739
+2027-01-01,73,contributivo,Pijaos Salud,3715
+2027-01-01,73,contributivo,Salud Total,189691
+2027-01-01,73,contributivo,Sanitas,121666
+2027-01-01,73,contributivo,Sura,2
+2027-01-01,73,subsidiado,Asmet Salud,77392
+2027-01-01,73,subsidiado,Coosalud,1933
+2027-01-01,73,subsidiado,Famisanar,42094
+2027-01-01,73,subsidiado,Mallamas,61
+2027-01-01,73,subsidiado,Nueva EPS,415519
+2027-01-01,73,subsidiado,Pijaos Salud,59556
+2027-01-01,73,subsidiado,Salud Total,168119
+2027-01-01,73,subsidiado,Sanitas,46784
+2027-01-01,76,contributivo,Asmet Salud,10709
+2027-01-01,76,contributivo,Cajacopi,1
+2027-01-01,76,contributivo,Comfaoriente,1
+2027-01-01,76,contributivo,Comfenalco Valle,218137
+2027-01-01,76,contributivo,Coosalud,47879
+2027-01-01,76,contributivo,Emssanar,54168
+2027-01-01,76,contributivo,Familiar de Colombia,6
+2027-01-01,76,contributivo,Famisanar,5687
+2027-01-01,76,contributivo,Fondo Pasivo Social De Los Ferrocarriles,6692
+2027-01-01,76,contributivo,Mallamas,817
+2027-01-01,76,contributivo,Mutual Ser,1
+2027-01-01,76,contributivo,Nueva EPS,522802
+2027-01-01,76,contributivo,SOS,421592
+2027-01-01,76,contributivo,Salud Total,198627
+2027-01-01,76,contributivo,Sanitas,428366
+2027-01-01,76,contributivo,Sura,523786
+2027-01-01,76,subsidiado,Asmet Salud,135834
+2027-01-01,76,subsidiado,Comfenalco Valle,70922
+2027-01-01,76,subsidiado,Coosalud,435454
+2027-01-01,76,subsidiado,Emssanar,731801
+2027-01-01,76,subsidiado,Familiar de Colombia,9
+2027-01-01,76,subsidiado,Famisanar,8042
+2027-01-01,76,subsidiado,Mallamas,5410
+2027-01-01,76,subsidiado,Nueva EPS,402294
+2027-01-01,76,subsidiado,SOS,156855
+2027-01-01,76,subsidiado,Salud Total,68199
+2027-01-01,76,subsidiado,Sanitas,73087
+2027-01-01,76,subsidiado,Sura,101216
+2027-01-01,81,contributivo,Capresoca,1
+2027-01-01,81,contributivo,Coosalud,2563
+2027-01-01,81,contributivo,Nueva EPS,35264
+2027-01-01,81,contributivo,Salud Total,216
+2027-01-01,81,contributivo,Sanitas,13524
+2027-01-01,81,contributivo,Sura,1
+2027-01-01,81,subsidiado,Cajacopi,1
+2027-01-01,81,subsidiado,Capresoca,3
+2027-01-01,81,subsidiado,Coosalud,39855
+2027-01-01,81,subsidiado,Nueva EPS,192419
+2027-01-01,81,subsidiado,Salud Total,119
+2027-01-01,81,subsidiado,Sanitas,35874
+2027-01-01,85,contributivo,Aliansalud,1
+2027-01-01,85,contributivo,Capresoca,20416
+2027-01-01,85,contributivo,Coosalud,1229
+2027-01-01,85,contributivo,Nueva EPS,63612
+2027-01-01,85,contributivo,Salud Total,263
+2027-01-01,85,contributivo,Sanitas,79348
+2027-01-01,85,contributivo,Sura,3
+2027-01-01,85,subsidiado,Cajacopi,3
+2027-01-01,85,subsidiado,Capresoca,143148
+2027-01-01,85,subsidiado,Coosalud,2187
+2027-01-01,85,subsidiado,Nueva EPS,93976
+2027-01-01,85,subsidiado,Salud Total,77
+2027-01-01,85,subsidiado,Sanitas,28891
+2027-01-01,86,contributivo,Emssanar,9980
+2027-01-01,86,contributivo,Familiar de Colombia,167
+2027-01-01,86,contributivo,Mallamas,4439
+2027-01-01,86,contributivo,Nueva EPS,36284
+2027-01-01,86,contributivo,Sanitas,2
+2027-01-01,86,contributivo,Sura,1
+2027-01-01,86,subsidiado,Emssanar,173124
+2027-01-01,86,subsidiado,Familiar de Colombia,4497
+2027-01-01,86,subsidiado,Mallamas,62253
+2027-01-01,86,subsidiado,Nueva EPS,42271
+2027-01-01,88,contributivo,Coosalud,8
+2027-01-01,88,contributivo,Nueva EPS,16803
+2027-01-01,88,contributivo,Sanitas,23452
+2027-01-01,88,subsidiado,Coosalud,1
+2027-01-01,88,subsidiado,Nueva EPS,15957
+2027-01-01,88,subsidiado,Sanitas,3969
+2027-01-01,91,contributivo,Mallamas,2291
+2027-01-01,91,contributivo,Nueva EPS,7602
+2027-01-01,91,contributivo,Sanitas,7832
+2027-01-01,91,subsidiado,Mallamas,29931
+2027-01-01,91,subsidiado,Nueva EPS,27595
+2027-01-01,91,subsidiado,Sanitas,1686
+2027-01-01,94,contributivo,Coosalud,3
+2027-01-01,94,contributivo,Nueva EPS,6697
+2027-01-01,94,subsidiado,Coosalud,2
+2027-01-01,94,subsidiado,Nueva EPS,48432
+2027-01-01,95,contributivo,Nueva EPS,19492
+2027-01-01,95,subsidiado,Nueva EPS,66590
+2027-01-01,97,contributivo,Mallamas,316
+2027-01-01,97,contributivo,Nueva EPS,5390
+2027-01-01,97,subsidiado,Mallamas,4829
+2027-01-01,97,subsidiado,Nueva EPS,24188
+2027-01-01,99,contributivo,Mallamas,2239
+2027-01-01,99,contributivo,Nueva EPS,10046
+2027-01-01,99,subsidiado,Mallamas,44948
+2027-01-01,99,subsidiado,Nueva EPS,35275
